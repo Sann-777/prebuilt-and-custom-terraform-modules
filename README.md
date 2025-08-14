@@ -30,6 +30,7 @@ This project demonstrates how to:
 ├── main.tf                 # Root module configuration
 ├── providers.tf            # AWS provider configuration
 ├── terraform.tf            # Terraform settings
+├── vpc.tf                  # VPC module
 
 ---
 
