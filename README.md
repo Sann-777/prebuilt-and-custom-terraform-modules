@@ -227,4 +227,3 @@ With this project:
 * A **custom module** provisions EC2, S3, and DynamoDB with flexible, environment-based settings.
 * Resource configurations are easily reusable across environments via variables.
 * Proper naming conventions ensure clarity and organization in AWS.
-
